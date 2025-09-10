@@ -1,0 +1,13 @@
+# BinaryLiberator - EXE File Extractor Requirements
+
+# Core Python packages
+rarfile>=4.0
+py7zr>=0.20.0
+python-magic>=0.4.27
+
+# Optional dependencies for enhanced functionality
+pefile>=2023.2.7
+
+# System requirements (install via package manager):
+# sudo apt install unrar p7zip-full cabextract unzip innoextract msitools unshield binwalk
+# sudo apt install python3-tk  # For GUI support
